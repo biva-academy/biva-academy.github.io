@@ -1,1 +1,5 @@
-# biva-academy.github.io
+# أكاديمية المقام – فضاء المتكوّن
+
+https://biva-academy.github.io
+
+© أكاديمية المقام. جميع الحقوق محفوظة.
